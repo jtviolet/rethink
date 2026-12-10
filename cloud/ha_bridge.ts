@@ -56,6 +56,7 @@ import RH90V9_WW from './devices/RH90V9_WW'
 import RV13D5JSD_D_US from './devices/RV13D5JSD_D_US'
 import WTL_FXU_BDV_NA_01 from './devices/WTL_FXU_BDV_NA_01'
 import FAFXU25006 from './devices/FAFXU25006'
+import FATIU21019 from './devices/FATIU21019'
 import TLVE5BB from './devices/TLVE5BB'
 import BDH_D30007_US from './devices/BDH_D30007_US'
 import DHUM_056905_WW from './devices/DHUM_056905_WW'
@@ -137,6 +138,7 @@ const t2deviceTypes: Record<string, T2Factory> = {
     UDV_TI4441_US, // LG DLEX8980V electric steam dryer, RV13D4ASJW_D_US read-only
     WTL_FXU_BDV_NA_01, // LG WashTower
     FAFXU25006, // LG WM5800HVA front-load washer, long 0xFF-escaped AABB framing with 72-byte records
+    FATIU21019, // LG WM8980HVA front-load washer, FAFXU25006's framing with F3P3CYK2_'s value tables
     TLVE5BB, // LG WT21BWV6 top-load washer, long 0xFF-escaped AABB framing with 50-byte records
     BDH_D30007_US, // LG DLHC5502V heat-pump dryer, long 0xFF-escaped AABB framing with 42-byte records
     DHUM_056905_WW,
